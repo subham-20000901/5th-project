@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.container{
+ background-color: white;
+ width:500px;
+ height:300px;
+ padding:25px;
+ border-radius: 5px;
+}
+input{
+    padding:5px;
+    width:80%;
+    margin-top: 10px;
+}
+button{
+    /* margin-top: 10px; */
+   
+    padding:5px 10px 5px 10px;
+    width:150px;
+    border-radius: 5px;
+    border:1px solid black;
+    background-color: white;
+}
+.notValid{
+    color:red;
+    margin:5px 0 10px;
+    font-size: 14px;
+}
+
+.valid{
+    color:green;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
